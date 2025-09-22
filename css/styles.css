@@ -1,0 +1,163 @@
+/* RESET Y ESTILO BASE */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+  }
+  
+  body {
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    padding: 50px;
+  }
+  
+  .container {
+    width: 100%;
+    max-width: 500px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    padding: 20px;
+  }
+  
+  /* FORMULARIO */
+  #task-form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+  }
+  
+  #task-input {
+    flex: 1;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  }
+  
+  #task-form button {
+    padding: 10px 15px;
+    font-size: 16px;
+    border: none;
+    border-radius: 4px;
+    background-color: #4caf50;
+    color: white;
+    cursor: pointer;
+  }
+  
+  #task-form button:hover {
+    background-color: #45a049;
+  }
+  
+  /* LISTA DE TAREAS */
+  #task-list {
+    list-style: none;
+  }
+  
+  .task-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+  }
+  
+  .task-text {
+    flex: 1;
+    margin-left: 10px;
+    font-size: 16px;
+  }
+  
+  .task-text.completed {
+    text-decoration: line-through;
+    color: #888;
+  }
+  
+  /* INPUT DE EDICIÓN */
+  .edit-input {
+    flex: 1;
+    padding: 6px 8px;
+    font-size: 16px;
+    border: 1px solid #aaa;
+    border-radius: 4px;
+  }
+  
+  /* BOTONES */
+  button {
+    padding: 5px 10px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+  }
+  
+  /* Botones Guardar y Editar */
+  .edit-btn, .save-btn {
+    background-color: #2196f3;
+    color: white;
+    margin-left: 5px;
+  }
+  
+  .edit-btn:hover, .save-btn:hover {
+    background-color: #1976d2;
+  }
+  
+  /* Botones Eliminar y Cancelar */
+  .delete-btn, .cancel-btn {
+    background-color: #f44336;
+    color: white;
+    margin-left: 5px;
+  }
+  
+  .delete-btn:hover, .cancel-btn:hover {
+    background-color: #d32f2f;
+  }
+  
+  /* FILTROS */
+  .filters {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+  }
+  
+  .filter-btn {
+    padding: 5px 10px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    background-color: #f7f7f7;
+    cursor: pointer;
+  }
+  
+  .filter-btn.active {
+    background-color: #2196f3;
+    color: white;
+    border-color: #1976d2;
+  }
+  
+  .filter-btn:hover {
+    background-color: #e0e0e0;
+  }
+  
+  /* CONTADOR Y BORRAR COMPLETADAS */
+  #task-count {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #555;
+  }
+  
+  #clear-completed {
+    margin-top: 10px;
+    padding: 5px 10px;
+    border-radius: 4px;
+    border: none;
+    background-color: #ff9800;
+    color: white;
+    cursor: pointer;
+  }
+  
+  #clear-completed:hover {
+    background-color: #fb8c00;
+  }
+  

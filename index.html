@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>todo-list-js</title>
+<link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+<main class="container">
+<h1>Todo List</h1>
+
+
+<form id="task-form" class="task-form" autocomplete="off">
+<input id="task-input" type="text" placeholder="Añadir nueva tarea..." />
+<button type="submit" id="add-btn">Añadir</button>
+</form>
+
+
+<div class="controls">
+<div class="filters">
+<button class="filter-btn active" data-filter="all">Todas</button>
+<button class="filter-btn" data-filter="active">Pendientes</button>
+<button class="filter-btn" data-filter="completed">Completadas</button>
+</div>
+<div class="info">
+<span id="task-count">0 tareas</span>
+<button id="clear-completed">Borrar completadas</button>
+</div>
+</div>
+
+
+<ul id="task-list" class="task-list" aria-live="polite"></ul>
+</main>
+
+
+<script src="js/app.js" defer></script>
+</body>
+</html>
