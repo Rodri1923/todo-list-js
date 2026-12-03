@@ -45,3 +45,6 @@ The interface labels are in Spanish:
 ## 👤 Author
 **Rodrigo Navone**
 [GitHub](https://github.com/Rodri1923) · [LinkedIn](https://www.linkedin.com/in/rodrigonavone)
+
+## 📄 License
+MIT — see [LICENSE](LICENSE).
