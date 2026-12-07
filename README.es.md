@@ -4,6 +4,8 @@
 
 > Aplicación web de gestión de tareas liviana, construida con JavaScript, HTML y CSS puros.
 
+<p align="center"><img src="docs/screenshot.png" alt="Todo List JS" width="520"></p>
+
 ## 📋 Descripción
 Un proyecto frontend pequeño enfocado en manipulación del DOM, manejo de eventos y almacenamiento persistente — sin frameworks, sin backend.
 
