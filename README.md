@@ -4,6 +4,8 @@
 
 > Lightweight task management web app built with vanilla JavaScript, HTML, and CSS.
 
+<p align="center"><img src="docs/screenshot.png" alt="Todo List JS" width="520"></p>
+
 ## 📋 Overview
 A small front-end project focused on core DOM manipulation, event handling, and persistent storage — no frameworks, no backend.
 
